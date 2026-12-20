@@ -1,0 +1,6 @@
+*.csv
+*.txt
+*.pbix
+*.key
+.env
+Secrets/
